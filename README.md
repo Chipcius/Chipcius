@@ -15,16 +15,6 @@ Full-stack development, cloud infrastructure, DevOps, and technical leadership f
 - DevOps & Infrastructure
 - Technical Consulting
 
-## GitHub Stats
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=Chipcius&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats" />
-</p>
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chipcius&layout=compact&hide_border=true" alt="Top Languages" />
-</p>
-
 ## Connect
 
 [![Website](https://img.shields.io/badge/Davelo-davelo.is-blue?style=flat)](https://davelo.is)
